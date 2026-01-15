@@ -1,0 +1,11 @@
+{
+  "name": "personal-learn-typescript",
+  "description": "https://www.youtube.com/watch?v=d56mG7DezGs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mfikriam/personal-learn-typescript.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
